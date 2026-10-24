@@ -25,3 +25,11 @@ __pycache__/
 .venv/
 venv/
 .env
+
+# 本地保留的临时检查脚本与旧版结果（不再纳入版本管理）
+/check_data.py
+/check_models.py
+/check_shapes.py
+/result_analysis.py
+/resnet_cifar10_comparison.csv
+/resnet_cifar10_comparison.png
