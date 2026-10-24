@@ -1,0 +1,4 @@
+﻿baseline_reference_depth,n,basic_actual_depth,bottleneck_actual_depth,basic_accuracy_pct,bottleneck_accuracy_pct,accuracy_change_bottleneck_minus_basic_pp,basic_error_pct,bottleneck_error_pct,error_change_bottleneck_minus_basic_pp,basic_parameters,bottleneck_parameters,parameter_change_bottleneck_minus_basic,basic_training_time_s,bottleneck_training_time_s,training_time_change_bottleneck_minus_basic_s,basic_peak_gpu_memory_mb,bottleneck_peak_gpu_memory_mb
+44,7,44,65,92.96,87.15,-5.81,7.04,12.85,5.81,658586,42810,-615776,1039.81,1229.52,189.71,438.47,422.11
+56,9,56,83,93.27,88.87,-4.4,6.73,11.13,4.4,853018,54906,-798112,1180.31,1637.06,456.75,552.25,494.06
+110,18,110,164,93.41,90.54,-2.87,6.59,9.46,2.87,1727962,109338,-1618624,2161.61,2950.67,789.06,1063.0,818.98

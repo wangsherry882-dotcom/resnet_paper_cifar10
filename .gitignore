@@ -1,0 +1,27 @@
+# Python 缓存
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 数据和模型权重
+/data/
+/checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# 训练日志
+/logs/
+*.log
+/runs/
+/wandb/
+
+# 压缩包和编辑器备份
+*.zip
+*.save
+*.save.*
+
+# 虚拟环境和本地私密配置
+.venv/
+venv/
+.env

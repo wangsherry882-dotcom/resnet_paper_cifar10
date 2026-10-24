@@ -1,0 +1,4 @@
+baseline_name,n,basic_actual_depth,bottleneck_actual_depth,basic_parameters,bottleneck_parameters,parameter_reduction_percent,basic_test_accuracy,bottleneck_test_accuracy,accuracy_change_bottle_minus_basic,bottleneck_training_seconds,bottleneck_training_minutes,bottleneck_peak_gpu_memory_mb
+ResNet-44,7,44,65,658586,42810,93.49970998472484,93.0,87.15,-5.849999999999994,1229.5201613679528,20.49200268946588,422.1083984375
+ResNet-56,9,56,83,853018,54906,93.56332457228335,92.91,88.87,-4.039999999999992,1637.062212318182,27.284370205303034,494.0625
+ResNet-110,18,110,164,1727962,109338,93.67243029649957,93.42,90.54,-2.8799999999999955,2950.6679512001574,49.17779918666929,818.98095703125

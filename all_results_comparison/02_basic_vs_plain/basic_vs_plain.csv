@@ -1,0 +1,6 @@
+﻿baseline_depth,n,basic_actual_depth,plain_actual_depth,basic_accuracy_pct,plain_accuracy_pct,accuracy_change_plain_minus_basic_pp,basic_error_pct,plain_error_pct,error_change_plain_minus_basic_pp,basic_parameters,plain_parameters,parameter_change_plain_minus_basic,basic_training_time_s,plain_training_time_s,training_time_change_plain_minus_basic_s,basic_peak_gpu_memory_mb,plain_peak_gpu_memory_mb
+20,3,20,20,91.35,90.71,-0.64,8.65,9.29,0.64,,269722,,,515.67,,,209.53
+32,5,32,32,92.53,90.12,-2.41,7.47,9.88,2.41,,464154,,,699.04,,,323.81
+44,7,44,44,92.96,89.23,-3.73,7.04,10.77,3.73,658586.0,658586,0.0,1039.81,911.13,-128.67,438.47,436.59
+56,9,56,56,93.27,87.99,-5.28,6.73,12.01,5.28,853018.0,853018,0.0,1180.31,1126.85,-53.46,552.25,550.0
+110,18,110,110,93.41,66.71,-26.7,6.59,33.29,26.7,1727962.0,1727962,0.0,2161.61,2109.37,-52.24,1063.0,1061.0

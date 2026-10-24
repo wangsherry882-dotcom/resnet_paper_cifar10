@@ -1,0 +1,15 @@
+{
+    "baseline_depth": 56,
+    "variant": "plain",
+    "n": 9,
+    "actual_depth": 56,
+    "seed": 1,
+    "batch_size": 128,
+    "max_iterations": 64000,
+    "parameters": 853018,
+    "total_training_seconds": 1126.8534293062985,
+    "peak_gpu_memory_mb": 549.9970703125,
+    "final_test_loss": 0.4310869819641113,
+    "final_test_accuracy": 87.99,
+    "final_test_error": 12.010000000000005
+}

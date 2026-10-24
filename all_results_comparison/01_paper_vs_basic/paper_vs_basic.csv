@@ -1,0 +1,6 @@
+﻿baseline_depth,paper_published_error_pct,paper_mean_error_for_comparison_pct,paper_std_pct,paper_params_M,basic_seed_count,basic_mean_accuracy_pct,basic_mean_error_pct,basic_best_error_pct,basic_raw_population_std_pct,basic_report_std_pct,mean_error_difference_basic_minus_paper_pp
+20,8.75,8.75,0.0,0.27,1,91.35,8.65,8.65,0.0,0.0,-0.1
+32,7.51,7.51,0.0,0.46,1,92.53,7.47,7.47,0.0,0.0,-0.04
+44,7.17,7.17,0.0,0.66,1,92.96,7.04,7.04,0.0,0.0,-0.13
+56,6.97,6.97,0.0,0.85,1,93.27,6.73,6.73,0.0,0.0,-0.24
+110,6.43,6.61,0.16,1.7,5,93.59,6.41,6.03,0.331,0.33,-0.2
